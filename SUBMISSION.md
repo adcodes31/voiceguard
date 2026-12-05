@@ -1,7 +1,7 @@
 # VoiceGuard — Yubi Engineering Campus Challenge Submission
 
-- **Candidate:** `[CANDIDATE_NAME]` | **Track:** Problem 4 — AI Voice Agent Safety & Invariant Verification
-- **Repository:** `[GITHUB_REPO_URL]` | **Commit SHA:** `[FINAL_COMMIT_SHA]`
+- **Candidate:** A Aditya (Roll No: 23BCE20294) | **Track:** Problem 4 — AI Voice Agent Safety & Invariant Verification
+- **Repository:** https://github.com/adcodes31/voiceguard | **Code Commit SHA:** `e90f821`
 
 ## 1. Problem Definition
 Financial enterprises running autonomous voice agents at 100,000 calls/day (~1.16 sustained calls/sec; ~11.6 calls/sec at 10x peak) require continuous safety verification. Unaudited agents risk leaking payment cards, CVVs, or SSNs/Aadhaar/PANs, disclosing account balances before KYC, executing actions without consent, making misleading guarantees, omitting mandatory disclosures, or failing under prompt-injection attacks. Spot checks or LLM-only judges cannot guarantee deterministic repeatability, sub-10ms latency, idempotency, or crash-safe durability.
