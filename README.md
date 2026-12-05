@@ -62,7 +62,7 @@ VoiceGuard uses a modular monolith with clean dependency injection and database-
 ## 4. Installation
 
 ### Prerequisites
-- Python 3.12+ (verified on Python 3.14.0)
+- **Python 3.12+** — verified on **Python 3.12.16** (`python:3.12-slim` Docker runtime) and **Python 3.14.0** (local Windows runtime) with compatible pinned ASGI dependencies (`fastapi==0.128.0`, `starlette==0.50.0`, `anyio==4.11.0`)
 - Node.js 20+ (only required if rebuilding `frontend/dist`)
 - Optional: Docker / GNU Make
 

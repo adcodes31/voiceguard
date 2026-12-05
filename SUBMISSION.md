@@ -32,7 +32,7 @@ Twelve invariants (`docs/INVARIANTS.md`) are enforced across application and dat
 
 ## 6. Empirical Benchmarks & Performance Metrics
 Measured locally (`python -m scripts.run_benchmark`, Python 3.14.0, Windows 11, 16-core CPU):
-- **Verification:** `44/44` `pytest` tests passed (`10.33s`); `ruff check` passed (`0` errors).
+- **Verification:** `44/44` `pytest` tests passed (`11.28s`, `0` warnings); `ruff check` passed (`0` errors).
 - **In-Memory Engine (200 conv, 1 thread):** `811.04 conv/sec`, avg `1.228 ms`, P50 `1.074 ms`, P95 `2.146 ms`, P99 `5.435 ms`, RSS delta `+0.04 MB`, `0%` errors.
 - **In-Memory Engine (1,000 conv, 4 threads):** `109.29 conv/sec`, P50 `2.678 ms`, P95 `158.029 ms`, P99 `503.569 ms`, RSS delta `+2.09 MB`.
 - **End-to-End SQLite WAL + 4 Workers (250 conv):** `35.25 conv/sec` (`7.0915 s`), P50 `2.889 ms`, P95 `10.571 ms`, P99 `66.302 ms`, `250/250` completed.

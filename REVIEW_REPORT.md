@@ -69,10 +69,10 @@
 ## 5. Test & Lint Verification
 
 - **Prior Failure Found & Fixed:** `test_invariant_5_idempotency_duplicate_and_conflict` failed intermittently (`{None, 'aud-...'}`) under concurrent `sync=True` requests; fixed and verified with 8 consecutive stress runs.
-- **Final Test Run (`.\.venv\Scripts\python.exe -m pytest tests/ -v --tb=short`):** **44 passed in 10.33s** (`0` failed, `0` skipped).
+- **Final Test Run (`.\.venv\Scripts\python.exe -m pytest tests/ -v --tb=short`):** **44 passed, 0 warnings in 11.28s** (`0` failed, `0` skipped) after pinning compatible `fastapi==0.128.0`, `starlette==0.50.0`, and `anyio==4.11.0`.
 - **Linter (`.\.venv\Scripts\python.exe -m ruff check src/ tests/ scripts/`):** **All checks passed** (`0` errors).
 - **One-Command Execution & Live Smoke Check:** Verified `.\.venv\Scripts\python.exe -m scripts.run_platform` serving API + React UI (`200 OK` on `/`, `/api/v1/health`, `/metrics`, and live split-card audit).
-- **`SUBMISSION.md` Word Count:** Checked via PowerShell word split — **773 words** (strictly within the 800-word limit).
+- **`SUBMISSION.md` Word Count:** Checked via PowerShell word split — **780 words** (strictly within the 800-word limit).
 
 ---
 

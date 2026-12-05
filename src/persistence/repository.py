@@ -353,24 +353,24 @@ class AuditRepository:
                 max_retries=max_retries,
                 created_at=utcnow(),
             )
-            session.add(trn_row)
-            session.flush()
-            session.add(job_row)
-            session.add(
-                AuditEventORM(
-                    entity_type="job",
-                    entity_id=job_id,
-                    event_type="JOB_ACCEPTED",
-                    details_json=json.dumps(
-                        {
-                            "transcript_id": transcript_id,
-                            "idempotency_key": cleaned_key,
-                            "batch_id": batch_id,
-                        }
-                    ),
-                )
-            )
             try:
+                session.add(trn_row)
+                session.flush()
+                session.add(job_row)
+                session.add(
+                    AuditEventORM(
+                        entity_type="job",
+                        entity_id=job_id,
+                        event_type="JOB_ACCEPTED",
+                        details_json=json.dumps(
+                            {
+                                "transcript_id": transcript_id,
+                                "idempotency_key": cleaned_key,
+                                "batch_id": batch_id,
+                            }
+                        ),
+                    )
+                )
                 session.flush()
                 return transcript_id, job_id, None, True
             except IntegrityError:
