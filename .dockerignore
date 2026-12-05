@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest_tmp/
+.ruff_cache/
+frontend/node_modules/
+frontend/dist/
+voiceguard.db*
+*.db
+*.log
+.git/

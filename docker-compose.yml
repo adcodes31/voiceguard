@@ -1,0 +1,21 @@
+services:
+  voiceguard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      VOICEGUARD_ENV: production
+      VOICEGUARD_LOG_LEVEL: INFO
+      DATABASE_URL: sqlite:////app/data/voiceguard.db
+      QUEUE_BACKEND: memory
+      QUEUE_MAX_SIZE: "10000"
+      WORKER_COUNT: "4"
+      SEED_ON_STARTUP: "true"
+    volumes:
+      - voiceguard_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  voiceguard_data:
