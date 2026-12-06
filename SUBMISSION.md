@@ -1,6 +1,8 @@
 # VoiceGuard — Yubi Engineering Campus Challenge Submission
 
-- **Candidate:** A Aditya (Roll No: 23BCE20294) | **Track:** Problem 4 — AI Voice Agent Safety & Invariant Verification
+- **Candidate Name:** AMURU ADITYA
+- **Institution & Roll Identifier:** Vellore Institute of Technology – Andhra Pradesh (VIT-AP) | 23BCE20294
+- **Track:** Problem 4 — AI Voice Agent Safety & Invariant Verification
 - **Repository:** https://github.com/adcodes31/voiceguard | **Code Commit SHA:** `e90f821`
 
 ## 1. Problem Definition
